@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>お問い合わせ</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #f6f7f9;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { text-align: center; margin-bottom: 28px; }
+    h1 { font-size: 1.7rem; margin: 0 0 8px; }
+    .lead { color: #555; margin: 0; font-size: .98rem; }
+    .card {
+      background: #fff;
+      border: 1px solid #e6e8eb;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .form-frame { width: 100%; border: 0; display: block; min-height: 1100px; background: #fff; }
+    .fallback { text-align: center; padding: 16px; font-size: .9rem; color: #666; }
+    .fallback a { color: #2563eb; }
+    footer { text-align: center; margin-top: 36px; color: #999; font-size: .82rem; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #16181c; }
+      .lead { color: #aaa; }
+      .card { background: #1f2228; border-color: #2c2f36; }
+      .form-frame { background: #1f2228; }
+      .fallback { color: #aaa; }
+      footer { color: #777; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>お問い合わせ</h1>
+      <p class="lead">アプリに関するご意見・ご要望・不具合のご報告は、以下のフォームよりお送りください。</p>
+    </header>
+
+    <div class="card">
+      <iframe
+        class="form-frame"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSd3f4bWjz5xdWzRWTinLF9NLfEHA7A462et14z-itSLrCh0Cg/viewform?embedded=true"
+        loading="lazy">
+        読み込んでいます…
+      </iframe>
+      <p class="fallback">
+        フォームが表示されない場合は
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd3f4bWjz5xdWzRWTinLF9NLfEHA7A462et14z-itSLrCh0Cg/viewform" target="_blank" rel="noopener">こちら</a>
+        からアクセスしてください。
+      </p>
+    </div>
+
+    <footer>© 2026 genkasaneiwa</footer>
+  </div>
+</body>
+</html>
